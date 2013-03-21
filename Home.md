@@ -6,7 +6,7 @@ This wiki will contain links to extra material from the lectures. Some of the co
 
 ## Lecture 2: Getting started with Android and Git
 
-- [Getting started with Git]()
+- [Getting started with Git](wiki/Getting-Started:-Git)
 - [Getting started with Android]()
 
 ## Lecture 3: More Scrum and eXtreme Programming
