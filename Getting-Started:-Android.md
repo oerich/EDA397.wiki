@@ -23,3 +23,5 @@ Here are some resources that we (Morgan and Erik) find useful. Feel free to add 
 - [Android Developer Site](http://developer.android.com) has everything you will ever need to complete the project (in terms of Android API at least)
 - [Vogella Tutorials](http://www.vogella.com/tutorials.html) provides examples and quite detailed tutorials.
 - [Stack Overflow](http://stackoverflow.com) is a great source when stuff breaks or fails. There are also many useful sites on the [Stack Exchange Network](http://stackexchange.com/sites#technology) that can help with user experience, Android, etc.
+
+There are many video tutorials and web courses on Android development. I (Morgan) have no experience with any of these, but based on a quick look [Android Bootcamp 2012](http://marakana.com/s/post/1017/android_bootcamp_series_2012_video_tutorial) looks good.
