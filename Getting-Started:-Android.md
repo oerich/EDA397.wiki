@@ -10,7 +10,7 @@ Do not forget to create a virtual device (AVD). We find that simpler models (suc
 
 # Your first application
 
-You are now ready to create your first app! You can either follow along the lecture video, clone the [`morganericsson/AndroidExamples`][] repository, or follow the excellent guides under `Training` at the [Android Developer Site][http://developer.android.com/training/index.html]. Mix and match as you prefer. If you run into any problems, check with friends, check the resources at the end of this page, or contact Morgan or Emil.
+You are now ready to create your first app! You can either follow along the lecture video, clone the [`morganericsson/AndroidExamples`][] repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html). Mix and match as you prefer. If you run into any problems, check with friends, check the resources at the end of this page, or contact Morgan or Emil.
 
 # Now what?
 
