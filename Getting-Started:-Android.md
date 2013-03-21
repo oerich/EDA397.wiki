@@ -1,6 +1,6 @@
 # Download and Setup
 
-You find everything you need to download and setup the Android SDK at the [Android Developer Site][http://developer.android.com]. Select `Develop` and then `Tools` to find the [Downloads][http://developer.android.com/sdk/index.html].
+You find everything you need to download and setup the Android SDK at the [Android Developer Site](http://developer.android.com). Select `Develop` and then `Tools` to find the [Downloads](http://developer.android.com/sdk/index.html).
 
 You can choose to either use a Eclipse, integrate into an existing IDE or just use the command line tools. Pick whatever you prefer, but if you are unsure, go for Eclipse (the UI makes certain things easier).
 
@@ -20,6 +20,6 @@ When you are done messing around with the guides and supplied examples, it is a 
 
 Here are some resources that we (Morgan and Erik) find useful. Feel free to add anything you think should be on this list.
 
-- [Android Developer Site][http://developer.android.com] has everything you will ever need to complete the project (in terms of Android API at least)
-- [Vogella Tutorials][http://www.vogella.com/tutorials.html] provides examples and quite detailed tutorials.
-- [Stack Overflow][http://stackoverflow.com] is a great source when stuff breaks or fails. There are also many useful sites on the [Stack Exchange Network][http://stackexchange.com/sites#technology] that can help with user experience, Android, etc.
+- [Android Developer Site](http://developer.android.com) has everything you will ever need to complete the project (in terms of Android API at least)
+- [Vogella Tutorials](http://www.vogella.com/tutorials.html) provides examples and quite detailed tutorials.
+- [Stack Overflow](http://stackoverflow.com) is a great source when stuff breaks or fails. There are also many useful sites on the [Stack Exchange Network](http://stackexchange.com/sites#technology) that can help with user experience, Android, etc.
