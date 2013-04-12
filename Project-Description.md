@@ -2,4 +2,4 @@
 
 [Download][DB] the database.
 
-[DB]: http://svncs.lnu.se/cth/database.zip
+[DB]: https://s3-eu-west-1.amazonaws.com/course-mats/EDA397/database.zip
