@@ -1,5 +1,3 @@
-# A Concurrent Compacting Garbage Collector for the Java Virtual Machine
-
 Last summer Intel released the Haswell processors, that implements
 Hardware Transactional Memory, a concept to optimistically coordinate
 concurrent threads. With the arrival of many-core processor chips,
