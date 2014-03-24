@@ -25,7 +25,7 @@ You can now `git commit` the files. Everytime you edit one of the tracked files,
 The respository you created is local and not connected to any "remote" source, such as GitHub. To connect it to GitHub, you issue `git remote add <name> <url>` as follows. (You should obviously replace the url with your own repository).
 
 ```bash
-git remote add origin https://github.com/morganericsson/AndroidExamples.git
+git remote add origin https://github.com/oerich/AndroidExamples.git
 ```
 
 You can now pull and push commits from and to the remote source, e.g.
