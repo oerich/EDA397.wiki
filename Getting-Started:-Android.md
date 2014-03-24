@@ -6,11 +6,13 @@ You can choose to either use a Eclipse, integrate into an existing IDE or just u
 
 Follow the instructions, and if you have any problems ask your friends, check the resources at the end of this page or contact Morgan or Emil.
 
-Do not forget to create a virtual device (AVD). We find that simpler models (such as the Nexus S) perform better, so if you think the emulator is unacceptably slow, pick a simpler model. Also make sure to enable snapshots or just leave it running all the time when you are working. The emulator is slow to use, and slow to start, at least on my (Morgan) Macs.
+Do not forget to create a virtual device (AVD). Note that the emulator can be a bit slow. We find that simpler models (such as the Nexus S) perform better, so if you think the emulator is unacceptably slow, pick a simpler model. Also make sure to enable snapshots or just leave it running all the time when you are working.
 
 # Your first application
 
 You are now ready to create your first app! You can either follow along the lecture video, clone the [`morganericsson/AndroidExamples`](https://github.com/morganericsson/AndroidExamples) repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html). Mix and match as you prefer. If you run into any problems, check with friends, check the resources at the end of this page, or contact Morgan or Emil.
+
+(Note that Morgan and I (Eric) decided to combine efforts to give some infrastructure for student courses around android in a shared repository [`morganericsson/AndroidExamples`](https://github.com/morganericsson/AndroidExamples) )
 
 # Now what?
 
@@ -18,7 +20,7 @@ When you are done messing around with the guides and supplied examples, it is a 
 
 # Useful resources
 
-Here are some resources that we (Morgan and Erik) find useful. Feel free to add anything you think should be on this list.
+Here are some resources that we (Morgan and Eric) find useful. Feel free to add anything you think should be on this list.
 
 - [Android Developer Site](http://developer.android.com) has everything you will ever need to complete the project (in terms of Android API at least)
 - [Vogella Tutorials](http://www.vogella.com/tutorials.html) provides examples and quite detailed tutorials.
