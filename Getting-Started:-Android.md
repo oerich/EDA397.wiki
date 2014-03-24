@@ -27,3 +27,8 @@ Here are some resources that we (Morgan and Eric) find useful. Feel free to add 
 - [Stack Overflow](http://stackoverflow.com) is a great source when stuff breaks or fails. There are also many useful sites on the [Stack Exchange Network](http://stackexchange.com/sites#technology) that can help with user experience, Android, etc.
 
 There are many video tutorials and web courses on Android development. I (Morgan) have no experience with any of these, but based on a quick look, [Android Bootcamp 2012](http://marakana.com/s/post/1017/android_bootcamp_series_2012_video_tutorial) looks good.
+
+## Books
+There is a multitude of very good tutorials available in the web. It is therefore not absolutely necessary to invest in a book. However, the question about a book has been frequently asked by students and the following works have been recommended by other students.
+* Hello Android  by Burnette 
+* Learn Java for Android Development by Friesen
