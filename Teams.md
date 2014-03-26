@@ -25,6 +25,7 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Nassiba el haskouri
 * Poornima Joshi
 * Sam
+* Viktor Nyblom
 
 ### Group 4
 * Daniel Brännlund
@@ -83,3 +84,5 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Ghazal Hejazi
 * Gustav Sundin
 * Tobias Wieland
+* Oscar Blomqvist
+* Tristan Chisci
