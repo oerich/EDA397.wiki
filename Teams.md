@@ -35,6 +35,7 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Mikael Johansson
 * Nelson Sekitoleko
 * Radha Thiayagarajan
+* Romain Colombo
 
 ### Group 5
 * Anders Gustafsson
@@ -44,6 +45,7 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Johannes Sjöberg
 * Johannes Vestlund
 * Oscar Brodefors
+* Abel Haile Magicho
 
 ### Group 6
 * Anton Bretting
@@ -78,6 +80,7 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Joel Lundell
 * Markus Berget
 * Mathias Dosé
+* Viktor
 
 ### Group 10
 * Azin 
