@@ -2,7 +2,7 @@
 
 * Andreas Mathisen - andreas.per.mathisen / mathisen
 * Jonas Lergell - jonaslergell / lergell
-* Jorge Antonio Diaz-Benito Soriano - jorge.diazbenitosoriano / ajorge
+* Jorge Antonio Diaz-Benito Soriano - jorge.diazbenitosoriano / ajorge (coach)
 * Magnus Sjöqvist
 * Maziar Shalbaf - maziar.shalbaf  
 * Robert Kaufmann
