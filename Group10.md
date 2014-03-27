@@ -7,4 +7,4 @@
 * Tristan Chisci
 
 # nice to know
-* https://github.com/blidet/repoGroup10
+* [Repository](https://github.com/blidet/repoGroup10)
