@@ -1,6 +1,6 @@
 ## Members 
 
-* Andreas Mathisen
+* Andreas Mathisen - andreas.per.mathisen / mathisen
 * Jonas Lergell - jonaslergell / lergell
 * Jorge Antonio Diaz-Benito Soriano
 * Magnus Sjöqvist
