@@ -6,7 +6,7 @@
 * Magnus Sjöqvist
 * Maziar Shalbaf - maziar.shalbaf  
 * Robert Kaufmann
-* Roberto Alcañiz rober87 / alcaniz
+* Roberto Alcañiz - rober87 / alcaniz
 
 ## Links 
 
