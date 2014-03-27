@@ -4,4 +4,4 @@
 * Nassiba el haskouri
 * Poornima Joshi
 * Sam
-* Viktor Nyblom
+* Viktor Nyblom (Project Manager) - viktor.nyblom@gmail.com
