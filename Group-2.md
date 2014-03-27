@@ -2,11 +2,11 @@
 
 * Andreas Mathisen - andreas.per.mathisen / mathisen
 * Jonas Lergell - jonaslergell / lergell
-* Jorge Antonio Diaz-Benito Soriano
+* Jorge Antonio Diaz-Benito Soriano - jorge.diazbenitosoriano / ajorge
 * Magnus Sjöqvist
-* Maziar Shalbaf
+* Maziar Shalbaf - maziar.shalbaf  
 * Robert Kaufmann
-* Roberto Alcañiz
+* Roberto Alcañiz rober87 / alcaniz
 
 ## Links 
 
