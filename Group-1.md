@@ -1,5 +1,5 @@
 # Team members:
-* Alexander Alekseev
+* Alexander Alekseev (Scrum Master for week 1)
 * Daniel Jonsson
 * Konstantinos Koukouvis
 * Marcello Steiner
