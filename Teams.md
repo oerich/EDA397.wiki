@@ -89,3 +89,4 @@ Here are the teams for the project in Agile Development Processes. Minor changes
 * Tobias Wieland
 * Oscar Blomqvist
 * Tristan Chisci
+* Zhenxiao Hao
