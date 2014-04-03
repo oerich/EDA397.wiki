@@ -18,4 +18,4 @@ The first two papers introduces Agile methods and Scrum. The next three (3-5) fo
 5. [A Disciplined Approach to Adopting Agile Practices: The Agile Adoption Framework](https://github.com/oerich/EDA397/blob/master/Papers/sidky_agile_adoption_framework.pdf?raw=true)
 6. [Experience report: the social nature of agile teams](https://github.com/oerich/EDA397/blob/master/Papers/whitworth_2008_social_nature_agile_teams.pdf?raw=true)
 
-(There is a seventh paper in the papers-folder in the repo, but I removed that from the reading list. I left the file in case anyone wanted to read it (out of interest)).
+(There are more papers in the papers-folder in the repo, but those are not part of the course material. I left the file in case anyone wanted to read it (out of interest)).
