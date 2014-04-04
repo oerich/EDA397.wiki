@@ -1,6 +1,6 @@
 The groups will meet with the customer during the following time on Fridays.
 
-The Acceptance tests will be held in room 400 on the 4th floor in Jupiter!
+The Acceptance tests will be held in room 400 on the 4th floor in Jupiter. Note that the Acceptance test on the 4th will be in room J243!
 
 Group 3: 13.00-13.10<br>
 Group 1: 13.12-13.22<br>
