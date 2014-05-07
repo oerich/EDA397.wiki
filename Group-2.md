@@ -14,4 +14,4 @@
 
 [GitHub repository](https://github.com/Stoyicker/agile_group2)
 
-[Project Leankit](agilearnolds.leankit.com)
+[Project Leankit](http://agilearnolds.leankit.com)
