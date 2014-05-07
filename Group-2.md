@@ -14,4 +14,4 @@
 
 [GitHub repository](https://github.com/Stoyicker/agile_group2)
 
-[Project Leankit](http://agilearnolds.leankit.com)
+[Kanban board](http://agilearnolds.leankit.com/Boards/View/102036908)
