@@ -1,11 +1,10 @@
 # Team members:
-* Alexander Alekseev (Scrum Master for week 1)
-* Daniel Jonsson
-* Konstantinos Koukouvis
-* Marcello Steiner
-* Pavel Rabetski
-* Santiago Munín González
-* Swathi Gopakumar
+* Fazal	Chaudhry
+* Jing	Wang
+* Arvid	Karlsson
+* Gustav	Dahl
+* Mukelabai	Muelabai
+* Priya Darshini	Chilaka
 
 # Link to the repo on github: 
-https://github.com/marcyb5st/agile-group-1
+Please share here.
