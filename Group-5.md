@@ -1,12 +1,9 @@
-Group 5
+* Mazen	Mohamad
+* Marc	Jamot
+* Pär	Linder
+* Qi	Wang
+* Alex	Tomescu
+* Rashid	Darwish
 
-* Anders Gustafsson
-* Fredrik Einarsson
-* Johannes Vestlund
-* Armin Gufler
-* Hampus Lilja
-* Johannes Sjöberg
-* Abel Haile Magicho
-* Oscar Brodefors
-
-[Group 5 github](https://github.com/ajgustafsson/agiledevelopment)
+# Links
+Please add links here (e.g. to github, pivotal tracker)
