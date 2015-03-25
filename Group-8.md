@@ -1,13 +1,10 @@
 Group 8 members:
 
-* Anders Axner
-* Andreea Olaru
-* Brian Katumba
-* Gosia Morawska
-* Jacob Larsson
-* Jahirul Haq
-* Thorvaldur Gautsson
+* Patrik	Wållgren
+* Nattapon	Thathong
+* Mohammad Reza	Haghshenas
+* Jiayu	Hu
+* Matthias	pernerstorfer
 
-[GitHub Repository](https://github.com/Jake91/PrincePolo)
-
-[Pivotal Tracker](https://www.pivotaltracker.com/s/projects/1043916)
+# Links
+Please add links here (e.g. to github, pivotal tracker)
