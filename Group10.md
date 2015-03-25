@@ -1,10 +1,9 @@
 # Members
-* Azin
-* Ghazal Hejazi
-* Gustav Sundin
-* Tobias Wieland
-* Oscar Blomqvist
-* Tristan Chisci
+* Alexander	Styre
+* Christos	Charalampous
+* Shima	Golbazkhanian
+* Lynnie	Nakyanzi
+* Haritha	Gangineri
 
-# nice to know
-* [Repository](https://github.com/blidet/repoGroup10)
+# Links
+Please add links here (e.g. to github, pivotal tracker)
