@@ -1,10 +1,9 @@
-Memebers:
-* Anton Bretting
-* Emma
-* Eric Britsman
-* Johan Fredriksson
-* Linlin Wang
-* Mei Ha
-* Özgür
+* Bashar	Nassar
+* Ugundei	Sukhbaatar
+* Alexey	Volyntsev
+* Yulai	Zhou
+* Gforgioj	Psfiridis-Psfiras
+* Luis	Durand
 
-[Group 6 Repo](https://github.com/Sajfer/EDA397-Group6)
+# Links
+Please add links here (e.g. to github, pivotal tracker)
