@@ -1,17 +1,12 @@
 ## Members 
 
-* Andreas Mathisen - andreas.per.mathisen / mathisen
-* Jonas Lergell - jonaslergell / lergell
-* Jorge Antonio Diaz-Benito Soriano - jorge.diazbenitosoriano / ajorge (coach)
-* Magnus Sjöqvist
-* Maziar Shalbaf - maziar.shalbaf  
-* Robert Kaufmann
-* Roberto Alcañiz - rober87 / alcaniz
+* Linus	Lindgren
+* Gregoire	Detrez
+* Alexander	Radway
+* Erik	Gil Forsman
+* Filip	Brynfors
+* Fredrik	Björk
 
 ## Links 
 
-[PivotalTracker project](https://www.pivotaltracker.com/s/projects/1043904)
-
-[GitHub repository](https://github.com/Stoyicker/agile_group2)
-
-[Kanban board](http://agilearnolds.leankit.com/Boards/View/102036908)
+Please add links here (e.g. to github, pivotal tracker)
