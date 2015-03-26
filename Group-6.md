@@ -2,7 +2,7 @@
 * Ugundei	Sukhbaatar
 * Alexey	Volyntsev
 * Yulai	Zhou
-* Gforgioj	Psfiridis-Psfiras
+* Georgios	Pseiridis-Pseiras
 * Luis	Durand
 
 # Links
