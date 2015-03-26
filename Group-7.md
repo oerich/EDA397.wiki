@@ -1,7 +1,7 @@
 * Khaled	Al Sabbagh
 * Daniel	Johansson
 * Mozhan	Soltani
-* Yigun	Li
+* Yiqun	Li
 * Joel Cedric	Lenselin
 * Carsten	Griesheimer
 
