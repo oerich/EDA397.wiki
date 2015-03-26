@@ -5,6 +5,7 @@ Group 8 members:
 * Mohammad Reza	Haghshenas
 * Jiayu	Hu
 * Matthias	pernerstorfer
+* Mahsa Mirtalebi
 
 # Links
 Please add links here (e.g. to github, pivotal tracker)
