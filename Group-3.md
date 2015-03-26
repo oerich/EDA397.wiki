@@ -1,6 +1,6 @@
 * Akram	Beygi Havrehegani
 * Muhammad	Nabeel
-* Erik	Silrander
+* Erik	Sikander
 * Markus	Ekström
 * Icar Dadi	Porvaldsson
 * Niel	Madlani
