@@ -2,7 +2,7 @@
 * Muhanad	Nabeel
 * Erik	Sikander
 * Markus	Ekström
-* Ivar Dadi	Thorvaldsson
+* Ívar Daði Þorvaldsson
 * Niel	Madlani
 
 
