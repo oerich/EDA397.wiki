@@ -8,4 +8,4 @@
 
 # Link to the repo on github: 
 *GitHub: https://github.com/gdahl92/EDA397-group1-2015
-*Tracker:
+Tracker: *
