@@ -7,5 +7,5 @@
 * Kehinde	Olaniyan
 
 # Links
-* Github: https://github.com/markm1992/AgileEDA397
-* Tracker: 
+* Github: https://github.com/spukki01/PairProgramming
+* Tracker: https://www.pivotaltracker.com/n/projects/1314922
