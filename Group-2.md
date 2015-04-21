@@ -9,4 +9,5 @@
 
 ## Links 
 
-Please add links here (e.g. to github, pivotal tracker)
+* Pivotal tracker: https://www.pivotaltracker.com/n/projects/1310480
+* Git: https://bitbucket.org/radway/agile
