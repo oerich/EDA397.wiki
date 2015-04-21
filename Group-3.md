@@ -13,4 +13,4 @@ Repository: https://github.com/sickan90/EDA397-Group-3-2015
 
 Tracker: https://www.pivotaltracker.com/n/projects/1310422
 
-Code Conventions: http://javascript.crockford.com/javacodeconventions.pdf
+Code Conventions: https://google-styleguide.googlecode.com/svn/trunk/javaguide.html
