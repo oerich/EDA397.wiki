@@ -6,4 +6,5 @@
 * Rashid	Darwish
 
 # Links
-Please add links here (e.g. to github, pivotal tracker)
+Github: https://github.com/paer/agile-android-project
+PivotalTracker:  https://www.pivotaltracker.com/projects/1313008
