@@ -9,4 +9,5 @@ Team members
 * Robin Andersson
 
 # Links
-Please add links here (e.g. to github, pivotal tracker)
+GitHub repo: https://github.com/JockeBerg/eda397 (private)
+Pivotal Tracker: https://www.pivotaltracker.com/n/projects/1310424
