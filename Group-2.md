@@ -6,7 +6,7 @@
 * Erik	Gil Forsman
 * Filip	Brynfors
 * Fredrik	Björk
-
+* Florence Mayo
 ## Links 
 
 * Pivotal tracker: https://www.pivotaltracker.com/n/projects/1310480
