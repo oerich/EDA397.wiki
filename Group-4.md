@@ -6,6 +6,7 @@ Team members
 * Zhenyu	Zhang
 * Daniel	Jonsson
 * Andres	Cavazos
+* Robin Andersson
 
 # Links
 Please add links here (e.g. to github, pivotal tracker)
