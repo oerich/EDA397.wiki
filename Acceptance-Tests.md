@@ -1,6 +1,13 @@
-The groups will meet with the customer during the following time on Thursdays.
+On this page you will find the schedule for acceptance tests. The Acceptance tests will be held in room 400 on the 4th floor in Jupiter. **Note that we start at 13:00 sharp**!
 
-The Acceptance tests will be held in room 400 on the 4th floor in Jupiter. **Note that we start at 13:00 sharp**!
+The schedule is quite tight so make sure to come prepared to the acceptance tests! Have the software running on the emulator or a phone and make sure that all your tasks are set to ACCEPT/REJECT in pivotal tracker!
+
+Please add emil.borjesson@chalmers.se to your PivotalTracker project.
+
+## Schedule for 2015-05-07
+Coming soon.
+
+## Schedule for 2015-04-23
 
 Group 9: 13.00 - 13.15<br>
 Group 5: 13.20 - 13.35<br>
@@ -14,6 +21,6 @@ Group 11: 15.40 - 15.55<br>
 Group 4: 16.00 - 16.15<br>
 Group 6: 16.20 - 16.35<br>
 
-The schedule is quite tight so make sure to come prepared to the acceptance tests! Have the software running on the emulator or a phone and make sure that all your tasks are set to ACCEPT/REJECT in pivotal tracker!
+
 
 NOTE! The schedule might change over time but in such case you will be informed about it during a lecture!
