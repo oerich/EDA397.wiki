@@ -5,13 +5,14 @@ The schedule is quite tight so make sure to come prepared to the acceptance test
 Please add emil.borjesson@chalmers.se to your PivotalTracker project.
 
 ## Schedule for 2015-05-07
-Coming soon.
+Since we were late in updating the schedule for this week we will reuse the schedule from 2015-04-23 today as well.
+For the upcoming acceptance tests the order will however be changed so keep an eye on this page.
 
 ## Schedule for 2015-04-23
 
 Group 9: 13.00 - 13.15<br>
-Group 5: 13.20 - 13.35<br>
-Group 8: 13.40 - 13.55<br>
+Group 5: 13.20 - 13.35<br> 
+Group 8: 13.40 - 13.55<br> 
 Group 10: 14.00 - 14.15<br>
 Group 3: 14.20 - 14.35<br>
 Group 2: 14.40 - 14.55<br>
