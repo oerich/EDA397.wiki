@@ -1,4 +1,4 @@
-You should conduct a post mortem analysis of the project of your group assignment. Based on this analysis, each of the team members shall submit a report. Focus on the following:
+You should conduct a post mortem analysis of the project of your group assignment. Based on this analysis, you as a group shall submit a report. Focus on the following:
 
 1. Which processes and practices did you use in your project?
 2. Approximately, how much time was spent (in total and by each group member) on the steps/activities involved as well as for the project as a whole? 
@@ -15,4 +15,4 @@ You should conduct a post mortem analysis of the project of your group assignmen
 7. How did you work together as a group in the project? What worked and not in your interaction(s)? 
 8. What would you do differently in a future but similar project? 
 
-Please upload your report to the group repository or send it to Eric (with CC to Emil) via email no later than May 23 24:00. Use your name or user-id (Chalmer or GU) as filename (e.g., ericknauss.pdf). The report should not exceed 5 pages and should be submitted as PDF. 
+Please upload your report to the group repository or send it to Eric (with CC to Emil) via email no later than June 9 24:00. Use your name or user-id (Chalmer or GU) as filename (e.g., ericknauss.pdf). The report should not exceed 10 pages and should be submitted as PDF. 
