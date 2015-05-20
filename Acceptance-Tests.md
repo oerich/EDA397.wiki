@@ -1,6 +1,6 @@
 On this page you will find the schedule for acceptance tests. The Acceptance tests will be held in room 400 on the 4th floor in Jupiter. **Note that we start at 13:00 sharp**!
 
-## Schedule for <b>2015-05-20<b>
+## Schedule for <b>2015-05-21<b>
 
 Group 8: 13.00 - 13.15<br>
 Group 4: 13.20 - 13.35<br> 
