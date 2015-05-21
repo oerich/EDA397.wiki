@@ -13,5 +13,6 @@ Action Items:
 * Each course representative: add your name and optionally picture and email to this wiki page.
 
 Christos Charalampous (chrcha at chalmers.student.se)
+Markus Ekström (marekst at chalmers.student.se)
 
 Thanks again, let me know any thoughts anytime. Our interaction is certainly not limited to the meetings. Keep me updated on any need (= trouble) or opportunity (= cool idea) to improve the course. 
