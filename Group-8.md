@@ -8,4 +8,5 @@ Group 8 members:
 * Mahsa Mirtalebi
 
 # Links
-Please add links here (e.g. to github, pivotal tracker)
+Github: https://github.com/Awarath/AgileDevelopmentProcesses/
+Pivotal Tracker: https://www.pivotaltracker.com/n/projects/1330222
