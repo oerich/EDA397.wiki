@@ -3,7 +3,9 @@
 * Alexey	Volyntsev
 * Yulai	Zhou
 * Georgios	Pseiridis-Pseiras
-* Luis	Durand
+* Louis	Durand
 
 # Links
 Please add links here (e.g. to github, pivotal tracker)
+
+https://uguudei.kanbanize.com/ctrl_board/3
