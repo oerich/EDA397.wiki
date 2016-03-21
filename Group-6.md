@@ -1,11 +1,13 @@
-* Bashar	Nassar
-* Ugundei	Sukhbaatar
-* Alexey	Volyntsev
-* Yulai	Zhou
-* Georgios	Pseiridis-Pseiras
-* Louis	Durand
+## Members 
 
-# Links
-Please add links here (e.g. to github, pivotal tracker)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+# Link to the repo on github:
 
-https://uguudei.kanbanize.com/ctrl_board/3
+* GitHub: https://github.com/xxxxx
+* Trello:
