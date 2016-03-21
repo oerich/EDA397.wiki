@@ -1,13 +1,13 @@
-* Khaled	Al Sabbagh
-* Daniel	Johansson
-* Mozhan	Soltani
-* Yiqun	Li
-* Joel Cedric	Lenselin
-* Carsten	Griesheimer
+## Members 
 
-# Links
-Please add links here (e.g. to github, pivotal tracker)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+# Link to the repo on github:
 
-Repository: https://github.com/AGP-Group-7/adroid-app
-
-Tracker: https://www.pivotaltracker.com/n/projects/1312940
+* GitHub: https://github.com/xxxxx
+* Trello:
