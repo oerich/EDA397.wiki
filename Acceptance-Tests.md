@@ -1,4 +1,4 @@
-On this page you will find the schedule for acceptance tests. The Acceptance tests will be held in room X on the 4th floor in Jupiter. **Note that we start at 13:00 sharp**!
+On this page you will find the schedule for acceptance tests. The Acceptance tests will be held in room X on the 4th floor in Jupiter. **Will be updated later**!
 
 ## Schedule for <b>2016-xx-xx<b>
 
