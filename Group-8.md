@@ -1,12 +1,13 @@
-Group 8 members:
+## Members 
 
-* Patrik	Wållgren
-* Nattapon	Thathong
-* Mohammad Reza	Haghshenas
-* Jiayu	Hu
-* Matthias	pernerstorfer
-* Mahsa Mirtalebi
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+# Link to the repo on github:
 
-# Links
-Github: https://github.com/Awarath/AgileDevelopmentProcesses/
-Pivotal Tracker: https://www.pivotaltracker.com/n/projects/1330222
+* GitHub: https://github.com/xxxxx
+* Trello:
