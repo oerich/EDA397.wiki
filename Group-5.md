@@ -1,10 +1,13 @@
-* Mazen	Mohamad
-* Marc	Jamot
-* Pär	Linder
-* Qi	Wang
-* Alex	Tomescu
-* Rashid	Darwish
+## Members 
 
-# Links
-* **Github:** https://github.com/paer/agile-android-project
-* **PivotalTracker:**  https://www.pivotaltracker.com/projects/1313008
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+# Link to the repo on github:
+
+* GitHub: https://github.com/xxxxx
+* Trello:
