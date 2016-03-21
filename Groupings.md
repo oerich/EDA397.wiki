@@ -4,3 +4,5 @@ To join a group, please enter your name and your email in [survey] https://www.s
 
 The survey also contains information that is intended to study the entry level of the knowledge base in class, but will not be considered when creating the groups.
 
+***
+
