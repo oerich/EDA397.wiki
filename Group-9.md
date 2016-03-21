@@ -1,9 +1,13 @@
-* Isak	Eriksson
-* Mikael	Friederici
-* Malin	Anker
-* Alma	Castillo Antolin
-* Rajesh	Thangaswamy
-* Sarah Jamil
+## Members 
 
-# Links
-Please add links here (e.g. to github, pivotal tracker)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+# Link to the repo on github:
+
+* GitHub: https://github.com/xxxxx
+* Trello:
