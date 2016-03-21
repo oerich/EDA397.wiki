@@ -7,7 +7,7 @@
 * 
 * 
 * 
-## Links 
+# Link to the repo on github:
 
-* 
-* Git: https://bitbucket.org/radway/agile
+* GitHub: https://github.com/xxxxx
+* Trello:
