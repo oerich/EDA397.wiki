@@ -9,6 +9,9 @@ Read Ch. 0 - 6. It is recommended to start with Chapter 4, as this chapter descr
 Note that Ch. 6 introduces a family of methodologies. The details of these are not important; what you should understand from Ch. 6 is how to adapt, create and evolve methodologies for different situations, teams, etc.
 
 ## Papers
+
+*Note:* We are currently updating the reading list. Please expect some changes. Papers that we add will be discussed in lectures.
+
 The first two papers introduces Agile methods and Scrum. The next three (3-5) focus on how Agile methods could/should be deployed. The final paper presents an experience study of how Agile teams work. You should read and reflect on these six papers; the material will be included in the exam.
 
 1. [An Introduction to Agile Methods](https://github.com/oerich/EDA397/blob/master/Papers/cohen_2004_intro_to_agile_methods.pdf?raw=true) 
