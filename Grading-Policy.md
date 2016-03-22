@@ -1,5 +1,19 @@
-You will be graded on what you ship, how you worked during the project, the post-mortem report, and the final exam. The latter two will make up the major part of you grade, 30% and 60% respectively. The final product and your process will contribute 5% each. 
+## Exam, 3 credits
 
-The 5% of the final product and the process will be divided into a total grade (3%) and bonus points (2%). // What does this mean?
+* Written exam, individual, 3.0 credits
+  * 60 points, 24 required to pass
 
-Since the exam and the post-mortem report are individual, only 10% of your grade will depend on the actual project. However, what you learned during the project and your analysis of the outcome will significantly affect the remaining 90%.
+Grades
+* Chalmers: 
+  * X < 24  Fail, 
+  * 24 ≤ X < 36  3, 
+  * 36 ≤ X < 48  4, 
+  * 48 ≤ X  5
+
+* GU
+  * X < 24  Fail, 
+  * 24 ≤ X < 48  G, 
+  * 48 ≤ X  VG
+
+## Project, 4.5 credits
+Grades: Fail/Pass based on project participation and group report
