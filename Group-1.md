@@ -8,7 +8,7 @@
 * 
 # AC/OC: Terese Besker/Magnus Ågren
 
-# Link to the repo on github: 
+# Links to repos: 
 * GitHub: https://github.com/xxxxx
 * Trello:
 
