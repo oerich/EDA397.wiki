@@ -8,7 +8,7 @@ Do not forget to create a virtual device (AVD). Note that the emulator can be a 
 
 # Your first application
 
-You are now ready to create your first app! You can either follow along the lecture video, clone the [`morganericsson/AndroidExamples`](https://github.com/morganericsson/AndroidExamples) repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html). Mix and match as you prefer.
+You are now ready to create your first app! You can either clone the [`oerich/AndroidExamples`](https://github.com/oerich/AndroidExamples) repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html). Mix and match as you prefer.
 
 # Useful resources
 
