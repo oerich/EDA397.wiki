@@ -10,6 +10,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/xxxxx
-* Trello:
+* Trello: https://trello.com/b/xxxxx
 
 * Group spokesperson:
