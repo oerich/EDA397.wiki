@@ -2,11 +2,13 @@
 
 * Michal Musialik gusmusimi@student.gu.se
 * Olliver Mattsson
-* Member_3
-* Member_4
-* Member_5
-* Member_6
+* Martin Calleberg
+* Peter Eliasson
+* Mustafa Hussein
 * Vidar Åsberg vidara@student.chalmers.se
+* Member_7
+* Member_8
+* Member_9
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
