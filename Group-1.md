@@ -10,7 +10,7 @@
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/Pedram87/EDA397-Group1
 * Trello: https://trello.com/b/MLxAOYO5/eda397-2016-group1
 * Other:
 * Group spokesperson (name and mail):Pedram Shirinbolaghi pedramshirin@hotmail.com
