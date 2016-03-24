@@ -2,7 +2,7 @@
 
 * Omar Thor Omarsson
 * Yazen Alabady
-* Member_3
+* Wissam Alfreijat
 * Member_4
 * Member_5
 * Member_6
