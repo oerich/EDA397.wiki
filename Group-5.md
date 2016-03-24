@@ -12,7 +12,7 @@
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/bjartur00/EDA397_2016_Group5
 * Trello: https://trello.com/b/LxLAn446/eda397-2016-group5
 * Other:
 * Group spokesperson (name and mail):
