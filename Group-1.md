@@ -6,7 +6,6 @@
 * Aikaterini Sereti
 * Jesper Karlberg
 * Berima Andam
-
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
