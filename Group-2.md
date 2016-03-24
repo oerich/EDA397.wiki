@@ -10,4 +10,4 @@
 * GitHub: https://github.com/AgileDevGroup2/xpNavigator
 * Trello: https://trello.com/b/xxxxx
 * Other:
-* Group spokesperson: Dominik Muth ([mail](muth@student.chalmers.se))
+* Group spokesperson: Dominik Muth (muth@student.chalmers.se)
