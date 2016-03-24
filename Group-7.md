@@ -13,6 +13,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/Jokab/EDA397_2016_Group7
-* Trello: https://trello.com/b/xxxxx
+* Trello: https://trello.com/b/ooxxpARB/eda397-2016-group7
 * Other:
 * Group spokesperson (Johan Eriksson and guserijobi@student.gu.se):
