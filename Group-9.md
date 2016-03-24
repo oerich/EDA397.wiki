@@ -1,6 +1,6 @@
 # Team members:
 
-* Michal Musialik
+* Member_1
 * Member_2
 * Member_3
 * Member_4
