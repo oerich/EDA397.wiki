@@ -1,9 +1,9 @@
 # Team members:
 
-* Member_1
-* Member_2
-* Member_3
-* Member_4
+* Niklas Johansson Miglavs
+* Niklas Larsson
+* Sofia Edström
+* Adalsteinn Axelsson
 * Member_5
 * Member_6
 * Member_7
@@ -15,4 +15,4 @@
 * GitHub: https://github.com/xxxxx
 * Trello: https://trello.com/b/xxxxx
 * Other:
-* Group spokesperson (name and mail):
+* Group spokesperson (name and mail): Sofiaed@student.chalmers.se
