@@ -6,9 +6,7 @@
 * Member_4
 * Member_5
 * Member_6
-* Member_7
-* Member_8
-* Member_9
+* Vidar Åsberg vidara@student.chalmers.se
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
