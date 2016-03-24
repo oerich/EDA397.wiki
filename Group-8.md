@@ -10,7 +10,7 @@
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/verath/EDA397_2016_Group8
 * Trello: https://trello.com/b/vnHy1Irg/eda397-2016-group8
 * Other:
 * Group spokesperson (name and mail):
