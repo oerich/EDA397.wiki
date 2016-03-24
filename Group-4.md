@@ -5,10 +5,8 @@
 * Sofia Edström
 * Adalsteinn Axelsson
 * Moses Msafiri
-* Member_6
-* Member_7
-* Member_8
-* Member_9
+* Yacoub Sattar
+
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
