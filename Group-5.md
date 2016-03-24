@@ -1,6 +1,6 @@
 # Team members:
 
-* Member_1
+* Omar Thor Omarsson
 * Member_2
 * Member_3
 * Member_4
@@ -13,6 +13,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/xxxxx
-* Trello: https://trello.com/b/xxxxx
+* Trello: https://trello.com/b/LxLAn446/eda397-2016-group5
 * Other:
 * Group spokesperson (name and mail):
