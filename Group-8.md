@@ -6,7 +6,7 @@
 * Peter Eliasson
 * Mustafa Hussein
 * Vidar Åsberg vidara@student.chalmers.se
-* Member_7
+* Michael Tran gustranmi@student.gu.se
 * Member_8
 * Member_9
 * Workshop Supervisor: Magnus Ågren
