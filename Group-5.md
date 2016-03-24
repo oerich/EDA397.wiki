@@ -15,4 +15,4 @@
 * GitHub: https://github.com/bjartur00/EDA397_2016_Group5
 * Trello: https://trello.com/b/LxLAn446/eda397-2016-group5
 * Other:
-* Group spokesperson (name and mail): Wissam Alfreijat wissama@student.chalmers.se
+* Group spokesperson (name and mail): Wissam Alfreijat wissama[at]student.chalmers.se
