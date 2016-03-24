@@ -6,7 +6,7 @@
 * 
 * 
 * 
-# AC/OC: Terese Besker/Magnus Ågren
+# Workshop Supervisor: Terese Besker
 
 # Links to repos: 
 * GitHub: https://github.com/xxxxx
