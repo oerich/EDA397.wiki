@@ -3,8 +3,8 @@
 * Danial Hosseini
 * Doni Ramadhan
 * Linus Hagvall
-* Palmi Thor Valgeirsson
-* Member_5
+* Pálmi Þór Valgeirsosn
+* Ívar Gautsson
 * Member_6
 * Member_7
 * Member_8
