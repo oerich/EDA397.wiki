@@ -7,8 +7,6 @@
 * Ívar Gautsson
 * Isabelle Frolich
 * Saulius Eidukas
-* Member_8
-* Member_9
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
