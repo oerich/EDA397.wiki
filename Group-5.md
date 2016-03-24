@@ -3,7 +3,7 @@
 * Omar Thor Omarsson
 * Yazen Alabady
 * Wissam Alfreijat
-* Member_4
+* Thorhildur Hafsteinsdottir
 * Member_5
 * Member_6
 * Member_7
