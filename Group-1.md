@@ -1,7 +1,7 @@
 # Team members:
 
 * Jimmy Hedström
-* Member_2
+* Pedram Shirinbolaghi
 * Member_3
 * Member_4
 * Member_5
@@ -15,4 +15,4 @@
 * GitHub: https://github.com/xxxxx
 * Trello: https://trello.com/b/xxxxx
 * Other:
-* Group spokesperson (name and mail):
+* Group spokesperson (name and mail):Pedram Shirinbolaghi pedramshirin@hotmail.com
