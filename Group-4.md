@@ -13,6 +13,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/Miglavs/DAT397_2016_Group4
-* Trello: https://trello.com/b/xxxxx
+* Trello: https://trello.com/b/YMzXXNgO/eda397-2016-group4
 * Other:
-* Group spokesperson (name and mail): Sofiaed@student.chalmers.se
+* Group spokesperson (name and mail): Sofia Edström, sofiaed@student.chalmers.se
