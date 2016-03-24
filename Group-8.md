@@ -13,6 +13,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/xxxxx
-* Trello: https://trello.com/b/xxxxx
+* Trello: https://trello.com/b/vnHy1Irg/eda397-2016-group8
 * Other:
 * Group spokesperson (name and mail):
