@@ -2,7 +2,7 @@
 
 * Jimmy Hedström
 * Pedram Shirinbolaghi
-* Member_3
+* Maximilian Kühl
 * Member_4
 * Member_5
 * Member_6
