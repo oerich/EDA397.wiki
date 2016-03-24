@@ -5,8 +5,8 @@
 * Linus Hagvall
 * Pálmi Þór Valgeirsosn
 * Ívar Gautsson
-* Member_6
-* Member_7
+* Isabelle Frolich
+* Saulius Eidukas
 * Member_8
 * Member_9
 * Workshop Supervisor: Magnus Ågren
