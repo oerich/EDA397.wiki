@@ -7,8 +7,7 @@
 * Mustafa Hussein
 * Vidar Åsberg vidara@student.chalmers.se
 * Michael Tran gustranmi@student.gu.se
-* Member_8
-* Member_9
+
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
@@ -16,3 +15,5 @@
 * Trello: https://trello.com/b/vnHy1Irg/eda397-2016-group8
 * Other:
 * Group spokesperson (name and mail):
+* Mustafa Hussein
+* mustafa.akeel@gmail.com
