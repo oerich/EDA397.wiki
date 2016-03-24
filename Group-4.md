@@ -4,7 +4,7 @@
 * Niklas Larsson
 * Sofia Edström
 * Adalsteinn Axelsson
-* Member_5
+* Moses Msafiri
 * Member_6
 * Member_7
 * Member_8
