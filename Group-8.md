@@ -1,7 +1,7 @@
 # Team members:
 
 * Michal Musialik gusmusimi@student.gu.se
-* Member_2
+* Olliver Mattsson
 * Member_3
 * Member_4
 * Member_5
