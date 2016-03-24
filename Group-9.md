@@ -14,5 +14,4 @@
 # Links to repos: 
 * GitHub: https://github.com/DanielHosseini/EDA397_2016_Group9
 * Trello: https://trello.com/b/S7XTePo0/eda397-2016-group9
-* Other:
-* Group spokesperson (name and mail):
+* Group spokesperson (name and mail): Linus Hagvall hagvall@student.chalmers.se
