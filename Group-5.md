@@ -1,7 +1,7 @@
 # Team members:
 
 * Omar Thor Omarsson
-* Member_2
+* Yazen Alabady
 * Member_3
 * Member_4
 * Member_5
