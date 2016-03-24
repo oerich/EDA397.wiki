@@ -9,7 +9,7 @@
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
-* GitHub: https://github.com/
+* GitHub: https://github.com/frenicth/EDA397_2016_Group6
 * Trello: https://trello.com/b/
 * Other:
 * Group spokesperson (name and mail): 
