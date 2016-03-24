@@ -12,7 +12,7 @@
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/Miglavs/DAT397_2016_Group4
 * Trello: https://trello.com/b/xxxxx
 * Other:
 * Group spokesperson (name and mail): Sofiaed@student.chalmers.se
