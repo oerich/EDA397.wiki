@@ -1,6 +1,6 @@
 # Team members:
 
-* Member_1
+* Jimmy Hedström
 * Member_2
 * Member_3
 * Member_4
