@@ -1,18 +1,13 @@
 # Team members:
 
-* Member_1
-* Member_2
-* Member_3
-* Member_4
-* Member_5
-* Member_6
-* Member_7
-* Member_8
-* Member_9
+* Dominik Muth
+* Thibault Krebs
+* Amrita Mukherjee
+* Shahanas Cholayil Mayankutty
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/AgileDevGroup2/xpNavigator
 * Trello: https://trello.com/b/xxxxx
 * Other:
 * Group spokesperson (name and mail):
