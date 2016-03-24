@@ -8,7 +8,7 @@
 * 
 *
 *
-Workshop Supervisor: Terese Besker
+* Workshop Supervisor: Terese Besker
 
 # Links to repos: 
 * GitHub: https://github.com/xxxxx
