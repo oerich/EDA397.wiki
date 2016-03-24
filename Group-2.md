@@ -8,6 +8,6 @@
 
 # Links to repos: 
 * GitHub: https://github.com/AgileDevGroup2/xpNavigator
-* Trello: https://trello.com/b/xxxxx
+* Trello: https://trello.com/b/NzucXrpY/eda397-2016-group2
 * Other:
 * Group spokesperson: Dominik Muth (muth@student.chalmers.se)
