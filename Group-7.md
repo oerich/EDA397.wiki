@@ -15,4 +15,4 @@
 * GitHub: https://github.com/xxxxx
 * Trello: https://trello.com/b/xxxxx
 * Other:
-* Group spokesperson (name and mail):
+* Group spokesperson (Johan Eriksson and guserijobi@student.gu.se):
