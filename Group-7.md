@@ -12,7 +12,7 @@
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
+* GitHub: https://github.com/Jokab/EDA397_2016_Group7
 * Trello: https://trello.com/b/xxxxx
 * Other:
 * Group spokesperson (Johan Eriksson and guserijobi@student.gu.se):
