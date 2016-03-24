@@ -1,10 +1,10 @@
 # Team members:
 
-* Member_1
-* Member_2
-* Member_3
-* Member_4
-* Member_5
+* Johan Eriksson
+* Jakob Csörgei Gustavsson
+* Anton Lunden 
+* Sinan Alazzawi
+* Dominik Einkemmer
 * Member_6
 * Member_7
 * Member_8
