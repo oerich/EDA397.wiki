@@ -1,6 +1,6 @@
 # Team members:
 
-* Member_1
+* Member_1 Danial Hosseini
 * Member_2
 * Member_3
 * Member_4
