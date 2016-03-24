@@ -1,13 +1,17 @@
-## Members 
+# Team members:
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+*
+*
+# Workshop Supervisor: Terese Besker
 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-# Link to the repo on github:
-
+# Links to repos: 
 * GitHub: https://github.com/xxxxx
-* Trello:
+* Trello: https://trello.com/b/xxxxx
+* Other:
+* Group spokesperson (name and mail)
