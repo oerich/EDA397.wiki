@@ -4,7 +4,7 @@
 * Yazen Alabady
 * Wissam Alfreijat
 * Thorhildur Hafsteinsdottir
-* Member_5
+* Wanzi Gu
 * Member_6
 * Member_7
 * Member_8
