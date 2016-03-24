@@ -1,0 +1,1 @@
+https://www.dropbox.com/s/z2yyvk1gogvqjf2/Agile%20Software%20Development%20-%20Alistair%20Cockburn%202nd%20Edition.pdf?dl=0
