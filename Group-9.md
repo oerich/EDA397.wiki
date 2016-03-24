@@ -1,8 +1,8 @@
 # Team members:
 
-* Member_1 Danial Hosseini
-* Member_2
-* Member_3
+* Danial Hosseini
+* Doni Ramadhan
+* Linus Hagvall
 * Member_4
 * Member_5
 * Member_6
