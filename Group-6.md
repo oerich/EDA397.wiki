@@ -1,18 +1,17 @@
 # Team members:
 
-* Member_1
-* Member_2
-* Member_3
-* Member_4
-* Member_5
-* Member_6
-* Member_7
-* Member_8
-* Member_9
+* Fredrik Nilsson
+* Kyriakos Malamas
+* Tibor Salagvardi
+* Jielin He
+* Fredrik Holmdahl
+* Hongxia Zhu
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
-* Trello: https://trello.com/b/xxxxx
+* GitHub: https://github.com/
+* Trello: https://trello.com/b/
 * Other:
-* Group spokesperson (name and mail):
+* Group spokesperson (name and mail): 
+Fredrik Holmdahl 
+freholmd@student.chalmers.se
