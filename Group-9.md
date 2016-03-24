@@ -12,7 +12,7 @@
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
-* GitHub: https://github.com/xxxxx
-* Trello: https://trello.com/b/xxxxx
+* GitHub: https://github.com/DanielHosseini/EDA397_2016_Group9
+* Trello: https://trello.com/b/S7XTePo0/eda397-2016-group9
 * Other:
 * Group spokesperson (name and mail):
