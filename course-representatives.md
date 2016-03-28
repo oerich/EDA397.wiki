@@ -1,4 +1,4 @@
-## Course representatives, suggestion:
+## Course representatives:
 
 ## From GU
 
