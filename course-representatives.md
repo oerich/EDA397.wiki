@@ -1,7 +1,9 @@
 ## Course representatives, suggestion:
 
-## 1st meeting
+## From GU
 
-## 2nd meeting
+Amrita Mukherjee
 
-## 3rd meeting
+
+## From Chalmers
+
