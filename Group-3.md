@@ -5,10 +5,7 @@
 * Hanna Matérne
 * Wissam Al Hindi
 * Hui Shen
-* Member_6
-* Member_7
-* Member_8
-* Member_9
+* Solomon Gugsa
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
