@@ -5,7 +5,7 @@
 * Wissam Alfreijat
 * Thorhildur Hafsteinsdottir
 * Wanzi Gu
-* Gökçe Uzer
+* Member_6
 * Member_7
 * Member_8
 * Member_9
