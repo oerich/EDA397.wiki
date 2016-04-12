@@ -1,15 +1,16 @@
-On this page you will find the schedule for acceptance tests. The Acceptance tests will be held in room X on the 4th floor in Jupiter. **Will be updated later**!
+On this page you will find the schedule for acceptance tests. 
 
-## Schedule for <b>2016-xx-xx<b>
+Time (30 min/each)	Group	Spokesperson
+13.15 – 13.45	Group 1	Pedram Shirinbolaghi
+13.45 – 14.15	Group 2	Dominik Muth
+14.15– 14.45	Group 3	Sebastian Blomberg
+14.45 – 15.15	Group 4	Sofia Edström
+15.15 – 15.45	Group 5	Wissam Alfreijat
 
-Group 8: <br>
-Group 4: <br> 
-Group 5: <br> 
-Group 7: <br>
-Group 2: <br>
-Group 10: <br>
-Group 1: <br>
-Group 3: <br>
-Group 6: <br>
-Group 9: <br>
-Group 11: <br>
+
+Time (30 min/each)	Group	Spokesperson
+13.15 – 13.45	Group 6	Fredrik Holmdahl 
+13.45 – 14.15	Group 7	Johan Eriksson 
+14.15– 14.45	Group 8	Mustafa Hussein 
+14.45 – 15.15	Group 9	Linus Hagvall 
+
