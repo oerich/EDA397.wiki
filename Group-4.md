@@ -6,6 +6,7 @@
 * Adalsteinn Axelsson
 * Moses Msafiri
 * Yacoub Sattar
+* Shohidul Islam
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
