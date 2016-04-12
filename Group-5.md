@@ -6,9 +6,6 @@
 * Thorhildur Hafsteinsdottir
 * Wanzi Gu
 * Shadi Malekzadeh
-* Member_7
-* Member_8
-* Member_9
 * Workshop Supervisor: Terese Besker
 
 # Links to repos: 
