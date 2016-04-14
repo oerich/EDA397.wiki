@@ -23,6 +23,7 @@ During the development the developers shall follow these coding standards:
 ![Context Diagram](http://userapan.myds.me/pair_programming_server/images/PairProgrammingApp_PackageDiagram.png)
 
 # Database Schema
+![ER-diagram](http://userapan.myds.me/pair_programming_server/images/ER-diagram.png)
     Users(_email_, nickname, password)
 
     Tasks(_taskid_, name, totalTime)
