@@ -15,4 +15,4 @@ You should conduct a post mortem analysis of the project as a group assignment. 
 7. How did you work together as a group in the project? What worked and not in your interaction(s)? 
 8. What would you do differently in a future but similar project? 
 
-Please send your report to your agile coach (i.e. Terese or Magnus; CC to Eric) via email **during the last lecture week** Use your group number as filename (e.g., group-17.pdf). The report should have 5-15 pages and should be submitted as PDF. 
+Please send your report to your agile coach (i.e. Terese or Magnus; CC to Eric) via email **during the last lecture week**. Use your group number as filename (e.g., group-17.pdf). The report should have 5-15 pages and conform to the [IEEE Formatting](http://icse2017.gatech.edu/sites/all/themes/icse2017website/downloads/8.5x11x2.zip) Guidelines. All submissions must be in PDF format. 
