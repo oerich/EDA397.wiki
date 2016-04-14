@@ -5,7 +5,6 @@
 * Anton Lunden 
 * Sinan Alazzawi
 * Dominik Einkemmer
-* Ritu Chakrapani
 * Abel Haile Magicho
 * Workshop Supervisor: Magnus Ågren
 
