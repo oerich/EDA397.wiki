@@ -15,6 +15,7 @@ You are now ready to create your first app! You can either clone the [`oerich/An
 Here are some resources for further reading. Feel free to add anything you think should be on this list.
 
 - [Android Developer Site](http://developer.android.com) has everything you will ever need to complete the project (in terms of Android API at least)
+    - For example: [using a REST API in Android](http://developer.android.com/training/basics/network-ops/connecting.html)
 - [Vogella Tutorials](http://www.vogella.com/tutorials.html) provides examples and quite detailed tutorials.
 - [Stack Overflow](http://stackoverflow.com) is a great source when stuff breaks or fails. There are also many useful sites on the [Stack Exchange Network](http://stackexchange.com/sites#technology) that can help with user experience, Android, etc.
 
