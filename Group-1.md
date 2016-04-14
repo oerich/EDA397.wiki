@@ -28,6 +28,6 @@ During the development the developers shall follow these coding standards:
         email -> Users.email
         taskid -> Tasks.taskid
 
-    Note(_nodeid_, owner, task, fileName, lineNo, comment)
+    Notes(_nodeid_, owner, task, fileName, lineNo, comment)
         owner -> Users.email
         task -> Tasks.taskid
