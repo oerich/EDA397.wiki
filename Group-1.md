@@ -16,5 +16,6 @@
 * Group spokesperson (name and mail):Pedram Shirinbolaghi pedramshirin@hotmail.com
 
 # Coding standards:
-* TODO
+During the development we shall follow these coding standards
+[https://source.android.com/source/code-style.html](https://source.android.com/source/code-style.html)
 
