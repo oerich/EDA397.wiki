@@ -19,3 +19,14 @@
 During the development the developers shall follow these coding standards:
 [https://source.android.com/source/code-style.html](https://source.android.com/source/code-style.html)
 
+    Users(_email_, nickname, password)
+
+    Tasks(_taskid_, name, totalTime)
+
+    TaskAssign(_email_, _taskid_)
+        email -> Users.email
+        taskid -> Tasks.taskid
+
+    Note(_nodeid_, owner, task, fileName, lineNo, comment)
+        owner -> Users.email
+        task -> Tasks.taskid
