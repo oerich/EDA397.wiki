@@ -23,6 +23,7 @@ During the development the developers shall follow these coding standards:
 ![Context Diagram](http://userapan.myds.me/pair_programming_server/images/PairProgrammingApp_PackageDiagram.png)
 
 # Database Schema
+The database will be divided into four tables where underline marks a key, while a right arrow denote a foreign key.
 ![ER-diagram](http://userapan.myds.me/pair_programming_server/images/ER-diagram.png)
 
     Users(_email_, nickname, password)
