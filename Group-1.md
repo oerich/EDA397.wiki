@@ -21,6 +21,14 @@ During the development the developers shall follow these coding standards:
 
 # Architectural Design
 ![Context Diagram](http://userapan.myds.me/pair_programming_server/images/PairProgrammingApp_PackageDiagram.png)
+* DB Component represents the MySQL database hosted on a private server
+* Backend Component is all the backend code which is running PHP for communicating with the DB Component
+* Authentication Component will take care of all the secure authentication with the Backend Component
+* UI Component consists of all view for the app
+* Task Manager Component is responsible for all communication between the UI and the Programming Functions
+* Programming Function Component consist of the Timer and Line-note Components
+* Timer Component will handle all the time taking features in the app
+* Line-note Component will enable the user to pin-point certain locs and add comments to them
 
 # Database Schema
 The database will be divided into four tables where underline marks a key, while a right arrow denote a foreign key.
