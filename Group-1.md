@@ -19,6 +19,7 @@
 During the development the developers shall follow these coding standards:
 [https://source.android.com/source/code-style.html](https://source.android.com/source/code-style.html)
 
+# Database Schema
     Users(_email_, nickname, password)
 
     Tasks(_taskid_, name, totalTime)
