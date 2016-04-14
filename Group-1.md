@@ -24,6 +24,7 @@ During the development the developers shall follow these coding standards:
 
 # Database Schema
 ![ER-diagram](http://userapan.myds.me/pair_programming_server/images/ER-diagram.png)
+
     Users(_email_, nickname, password)
 
     Tasks(_taskid_, name, totalTime)
