@@ -19,6 +19,9 @@
 During the development the developers shall follow these coding standards:
 [https://source.android.com/source/code-style.html](https://source.android.com/source/code-style.html)
 
+# Architectural Design
+![Context Diagram](http://userapan.myds.me/pair_programming_server/images/PairProgrammingApp_PackageDiagram.png)
+
 # Database Schema
     Users(_email_, nickname, password)
 
