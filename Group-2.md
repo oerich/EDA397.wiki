@@ -14,4 +14,8 @@
 * Group spokesperson: Dominik Muth (muth@student.chalmers.se)
 
 # Application
+
+## Code Style
+
+## Libraries
 * OAuth-Wrapper: https://github.com/codepath/android-oauth-handler
