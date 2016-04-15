@@ -12,3 +12,6 @@
 * Trello: https://trello.com/b/NzucXrpY/eda397-2016-group2
 * Other:
 * Group spokesperson: Dominik Muth (muth@student.chalmers.se)
+
+# Application
+* OAuth-Wrapper: https://github.com/codepath/android-oauth-handler
