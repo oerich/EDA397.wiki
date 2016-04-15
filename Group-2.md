@@ -4,6 +4,7 @@
 * Thibault Krebs
 * Amrita Mukherjee
 * Shahanas Cholayil Mayankutty
+* Kim Egenvall
 * Shireen Yusur
 * **Workshop Supervisor:** Terese Besker
 
