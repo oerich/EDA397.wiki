@@ -1,3 +1,12 @@
+# Primer
+For an introduction to [version control](https://git-scm.com/video/what-is-version-control) in general, and git in particular, the git documentation provides a short series of [video clips](https://git-scm.com/videos). There is also an [online tutorial](https://try.github.io) covering both git, and integration with github.
+
+The [about](https://git-scm.com/about) section of the git web site covers some noteworthy aspects of git compared to other version control systems. When learning git, consider in particular:
+
+- [The staging area](https://git-scm.com/about/staging-area)
+- [The distributed nature of git](https://git-scm.com/about/distributed)
+- [Local branching and merging](https://git-scm.com/about/branching-and-merging)
+
 # Download and Setup
 
 Depending on what operating system you run and what development environments you use, you may already have Git installed. We will focus on the command line interface of Git in this tutorial (once you understand how to use it, you may use whatever GUI client you like), so open a terminal or command prompt and type `git`. If you get something other than a file not found error, you should be good to go.
