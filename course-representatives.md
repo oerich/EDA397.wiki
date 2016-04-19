@@ -4,7 +4,12 @@
 
 Amrita Mukherjee
 
+Einkemmer Dominik
+
 ## From Chalmers
 
-Shahanas Cholayil Mayankutty 
+Shahanas Cholayil Mayankutty
 
+Kyriakos Malamas
+
+Tibor Salagvárdi
