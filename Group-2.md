@@ -22,3 +22,9 @@ https://source.android.com/source/code-style.html
 
 ## Libraries
 * OAuth-Wrapper: https://github.com/codepath/android-oauth-handler
+
+## Class Diagram
+![Class Diagram](http://indidude.de/stuff/Class_Diagram_Agile.png)
+
+## Use Case Diagram
+![Use Case Diagram](http://indidude.de/stuff/UseCase_Diagram_Agile.png)
