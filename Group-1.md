@@ -36,12 +36,12 @@ The database will be divided into four tables where underline marks a key, while
 
     Users(_email_, nickname, password)
 
-    Tasks(_taskid_, name, totalTime)
+    Tasks(_task_id_, name, total_time)
 
-    TaskAssign(_email_, _taskid_)
+    TaskAssign(_email_, _task_id_)
         email -> Users.email
-        taskid -> Tasks.taskid
+        task_id -> Tasks.task_id
 
-    Notes(_nodeid_, owner, task, fileName, lineNo, comment)
+    Notes(_nodeid_, owner, task_id, file_name, line_no, comment)
         owner -> Users.email
-        task -> Tasks.taskid
+        task_id -> Tasks.task_id
