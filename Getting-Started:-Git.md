@@ -51,3 +51,4 @@ For more information about how to set up remote repositories at GitHub refer to 
 
 - [Git web site](http://git-scm.com)
 - [Pro Git](http://git-scm.com/book) (freely available book on Git)
+- [Simple guide/cheat sheet](http://rogerdudler.github.io/git-guide)
