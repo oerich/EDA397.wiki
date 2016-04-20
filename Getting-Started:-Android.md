@@ -24,7 +24,7 @@ Do not forget to create a virtual device (AVD). Note that the emulator can be a 
 
 # Your first application
 
-You are now ready to create your first app! You can either clone the [`oerich/AndroidExamples`](https://github.com/oerich/AndroidExamples) repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html). Mix and match as you prefer.
+You are now ready to create your first app! You can either clone the [`oerich/AndroidExamples`](https://github.com/oerich/AndroidExamples) repository, or follow the excellent guides under `Training` at the [Android Developer Site](http://developer.android.com/training/index.html), for example [building your first app](http://developer.android.com/training/basics/firstapp). Mix and match as you prefer.
 
 # Useful resources
 
