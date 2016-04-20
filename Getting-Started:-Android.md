@@ -3,7 +3,7 @@
 # Primer
 The [Android Developer Site] covers a wealth of information about any and all things Android.
 One way to approach this vast material is to start with
-[how and Android app is run](http://developer.android.com/training/basics/activity-lifecycle/starting.html),
+[how an Android app is run](http://developer.android.com/training/basics/activity-lifecycle/starting.html),
 and after that look into descriptions of [fundamental concepts](http://developer.android.com/guide/components/fundamentals.html).
 Concepts of particular relevance for basic apps are further detailed under
 - [Activity lifecycle](http://developer.android.com/training/basics/activity-lifecycle/index.html)
