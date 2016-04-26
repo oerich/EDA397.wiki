@@ -20,7 +20,7 @@ During the development the developers shall follow these coding standards:
 [https://source.android.com/source/code-style.html](https://source.android.com/source/code-style.html)
 
 # Architectural Design
-![Context Diagram](http://userapan.myds.me/pair_programming_server/images/PairProgrammingApp_PackageDiagram.png)
+![Context Diagram](http://userapan.myds.me/img_server/PairProgrammingApp_PackageDiagram.png)
 * DB Component represents the MySQL database hosted on a private server
 * Backend Component is all the backend code which is running PHP for communicating with the DB Component
 * Authentication Component will take care of all the secure authentication with the Backend Component
@@ -32,7 +32,7 @@ During the development the developers shall follow these coding standards:
 
 # Database Schema
 The database will be divided into four tables where underline marks a key, while a right arrow denote a foreign key.
-![ER-diagram](http://userapan.myds.me/pair_programming_server/images/ER-diagram.png)
+![ER-diagram](http://userapan.myds.me/img_server/ER-diagram.png)
 
     Users(_email_, nickname, password)
 
