@@ -5,7 +5,6 @@
 * Anton Lunden 
 * Sinan Alazzawi
 * Dominik Einkemmer
-* Abel Haile Magicho
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
