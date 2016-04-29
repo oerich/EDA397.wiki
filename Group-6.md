@@ -7,6 +7,7 @@
 * Fredrik Holmdahl
 * Hongxia Zhu
 * Workshop Supervisor: Magnus Ågren
+
 # Links to repos: 
 * GitHub: https://github.com/frenicth/EDA397_2016_Group6
 * Trello: https://trello.com/b/yYBjAutj/eda397-2016-group6
