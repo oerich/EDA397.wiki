@@ -15,3 +15,6 @@
 * Group spokesperson (name and mail): 
 Fredrik Holmdahl 
 freholmd@student.chalmers.se
+
+# Coding Style
+* https://source.android.com/source/code-style.html
