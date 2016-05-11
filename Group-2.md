@@ -17,6 +17,10 @@
 
 # Application
 
+## Screen-shots
+[![Login](http://indidude.de/stuff/xpNavigator-login_small.png)](http://indidude.de/stuff/xpNavigator-login.png) [![BoardList](http://indidude.de/stuff/xpNavigator-boards_small.png)](http://indidude.de/stuff/xpNavigator-boards.png)
+[![BoardView](http://indidude.de/stuff/xpNavigator-lists_small.png)](http://indidude.de/stuff/xpNavigator-lists.png) [![Timer](http://indidude.de/stuff/xpNavigator-timer_small.png)](http://indidude.de/stuff/xpNavigator-timer.png)
+
 ## Code Style 
 https://source.android.com/source/code-style.html
 
