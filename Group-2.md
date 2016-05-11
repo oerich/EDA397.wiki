@@ -32,8 +32,32 @@
 ## Application
 
 ### Screen-shots
-[![Login](http://indidude.de/stuff/xpNavigator-login_small.png)](http://indidude.de/stuff/xpNavigator-login.png) [![BoardList](http://indidude.de/stuff/xpNavigator-boards_small.png)](http://indidude.de/stuff/xpNavigator-boards.png)
-[![BoardView](http://indidude.de/stuff/xpNavigator-lists_small.png)](http://indidude.de/stuff/xpNavigator-lists.png) [![Timer](http://indidude.de/stuff/xpNavigator-timer_small.png)](http://indidude.de/stuff/xpNavigator-timer.png)
+<table>
+  <tr>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-login.png">
+        <img src="http://indidude.de/stuff/xpNavigator-login_small.png" alt="Login"/>
+      </a>
+    </td>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-boards.png">
+        <img src="http://indidude.de/stuff/xpNavigator-boards_small.png" alt="Login"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-lists.png">
+        <img src="http://indidude.de/stuff/xpNavigator-lists_small.png" alt="Login"/>
+      </a>
+    </td>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-timer.png">
+        <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Login"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### Code Style 
 https://source.android.com/source/code-style.html
