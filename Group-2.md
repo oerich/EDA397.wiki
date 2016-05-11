@@ -36,24 +36,24 @@
   <tr>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-login.png">
-        <img src="http://indidude.de/stuff/xpNavigator-login_small.png" alt="Login"/>
+        <img src="http://indidude.de/stuff/xpNavigator-login_small.png" alt="Login" width="50%"/>
       </a>
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-boards.png">
-        <img src="http://indidude.de/stuff/xpNavigator-boards_small.png" alt="Login"/>
+        <img src="http://indidude.de/stuff/xpNavigator-boards_small.png" alt="Login" width="50%"/>
       </a>
     </td>
   </tr>
   <tr>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-lists.png">
-        <img src="http://indidude.de/stuff/xpNavigator-lists_small.png" alt="Login"/>
+        <img src="http://indidude.de/stuff/xpNavigator-lists_small.png" alt="Login" width="50%"/>
       </a>
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-timer.png">
-        <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Login"/>
+        <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Login" width="50%"/>
       </a>
     </td>
   </tr>
