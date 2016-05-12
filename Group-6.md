@@ -6,6 +6,7 @@
 * Jielin He
 * Fredrik Holmdahl
 * Hongxia Zhu
+* kehinde olaniyan
 * Workshop Supervisor: Magnus Ågren
 
 # Links to repos: 
