@@ -42,26 +42,26 @@
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-boards.png">
-        <img src="http://indidude.de/stuff/xpNavigator-members_small.png" alt="Login" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-boards_small_2.0.png" alt="Boards" width=300px/>
       </a>
     </td>
   </tr>
   <tr>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-lists.png">
-        <img src="http://indidude.de/stuff/xpNavigator-lists_small.png" alt="Login" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-lists_small.png" alt="Lists" width=300px/>
       </a>
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-timer.png">
-        <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Login" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Timer" width=300px/>
       </a>
     </td>
   </tr>
   <tr>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-members.png">
-        <img src="http://indidude.de/stuff/xpNavigator-members_small.png" alt="Login" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-members_small.png" alt="Members" width=300px/>
       </a>
     </td>
     <td> 
