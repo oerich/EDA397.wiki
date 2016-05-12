@@ -42,7 +42,7 @@
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-boards.png">
-        <img src="http://indidude.de/stuff/xpNavigator-boards_small.png" alt="Login" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-members_small.png" alt="Login" width=300px/>
       </a>
     </td>
   </tr>
@@ -56,6 +56,15 @@
       <a href="http://indidude.de/stuff/xpNavigator-timer.png">
         <img src="http://indidude.de/stuff/xpNavigator-timer_small.png" alt="Login" width=300px/>
       </a>
+    </td>
+  </tr>
+  <tr>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-members.png">
+        <img src="http://indidude.de/stuff/xpNavigator-members_small.png" alt="Login" width=300px/>
+      </a>
+    </td>
+    <td> 
     </td>
   </tr>
 </table>
