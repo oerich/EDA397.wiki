@@ -66,7 +66,7 @@
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-card.png">
-        <img src="http://indidude.de/stuff/xpNavigator-card_small.png" alt="Card" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-card_small_2.0.png" alt="Card" width=300px/>
       </a>
     </td>
   </tr>
