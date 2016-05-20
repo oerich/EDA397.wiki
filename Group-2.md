@@ -66,8 +66,16 @@
     </td>
     <td> 
       <a href="http://indidude.de/stuff/xpNavigator-card.png">
-        <img src="http://indidude.de/stuff/xpNavigator-card_small_2.0.png" alt="Card" width=300px/>
+        <img src="http://indidude.de/stuff/xpNavigator-card_small_2.1.png" alt="Card" width=300px/>
       </a>
+    </td>
+  </tr>
+  <tr>
+    <td> 
+      <a href="http://indidude.de/stuff/xpNavigator-dragndrop.png">
+        <img src="http://indidude.de/stuff/xpNavigator-dragndrop_small.png" alt="Members" width=300px/>
+      </a>
+    </td>
     </td>
   </tr>
 </table>
