@@ -1,3 +1,5 @@
+> This page will be updated soon to reflect changes in course literature.
+
 ## Agile Software Development (A. Cockburn)
 
 Read Ch. 0 - 6. It is recommended to start with Chapter 4, as this chapter describes on how to design an agile methodology for your group. The following subsections are not as important and can be skipped:
