@@ -1,14 +1,23 @@
 > This page will be updated soon to reflect changes in course literature.
 
-## Agile Software Development (A. Cockburn)
+## Course Book
 
-Read Ch. 0 - 6. It is recommended to start with Chapter 4, as this chapter describes on how to design an agile methodology for your group. The following subsections are not as important and can be skipped:
+In 2017, we change the course book. We still value the old book a lot, but the critical discussion in Meyer2014 promises to be more hands-on for a Master level course. Thus, we will give a list of other recommended books below, but will rely on the official course book and complementing papers (see below).
 
-- *Collaboration in Other Engineerings*, (in Ch. 1.1)
-- *Agile outside Software Development*, (in Ch. 5.1)
-- *Crystal Clear* and *Stretching Crystal Clear to Yellow*, (in Ch. 6.1)
+### Meyer, B. (2014) Agile!: The Good, the Hype and the Ugly (Official course book)
 
-Note that Ch. 6 introduces a family of methodologies. The details of these are not important; what you should understand from Ch. 6 is how to adapt, create and evolve methodologies for different situations, teams, etc.
+Meyer, B. (2014) Agile!: The Good, the Hype and the Ugly (ISBN: 978-3319051543)
+
+> TODO: add some instructions on how to read this book for the course.
+
+### Recommended books (optional readings)
+* Agile Software Development (A. Cockburn): I warmly recommend this book. It offers a great reflection about the nature of agile methods.
+* Extreme Programming Explained (K. Beck; Addison-Wesley; 2000)
+
+> TODO add
+> * Scrum
+> * Lean Start-up
+> * Lean Software Development
 
 ## Papers
 
