@@ -39,5 +39,6 @@ These papers provide some theoretical background. They may not be discussed dire
 ### Further reading
 The following papers might be helpful to elaborate on specific topics, either to support the project part of the course, or to trigger further studies after the course. 
 
+1. Shi Hao Zijdemans, Christoph Johann Stettina: Contracting in Agile Software Projects: State of Art and How to Understand It. In: Proc. of 15th Int. Conf. on Agile Processes in Software Engineering and Extreme Programming (XP 2014), pp 78-93, DOI: [10.1007/978-3-319-06862-6_6](http://dx.doi.org/10.1007/978-3-319-06862-6_6), Rome, Italy, 2014
 1. Knauss, E.; Pelliccione, P.; Heldal, R.; Ågren, M.; Hellman, S. & Maniette, D.: Continuous Integration Beyond the Team: A Tooling Perspective on Challenges in the Automotive Industry. In: Proceedings of the 10th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM ’16), ACM, DOI: [10.1145/2961111.2962639](http://dx.doi.org/10.1145/2961111.2962639), 2016
 1. Daniel Ståhl, Torvald Mårtenssonb, Jan Bosch: The Continuity of Continuous Integration: Correlations and Consequences. In: Journal of Systems and Software; DOI: [10.1016/j.jss.2017.02.003](http://dx.doi.org/10.1016/j.jss.2017.02.003), 2017
