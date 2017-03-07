@@ -21,7 +21,8 @@ These papers offer more detail beyond the course book and are referenced in lect
 1. [An Introduction to Agile Methods](https://github.com/oerich/EDA397/blob/master/Papers/cohen_2004_intro_to_agile_methods.pdf?raw=true) 
 1. [Scrum Development Process](https://github.com/oerich/EDA397/blob/master/Papers/schwaber_1995_scrum_dev_process.pdf?raw=true)
 1. Nilsson, A.; Berger, C.; Bosch, J.: Visualizing Testing Activities to Support Continuous Integration: A Multiple Case Study. In: Proc. of 15th Int. Conf. on Agile Processes in Software Engineering and Extreme Programming (XP 2014), pp 171-186, DOI 10.1007/978-3-319-06862-6_12, Rome, Italy, 2014.
-1. Rahman, A. A. U.; Helms, E.; Williams, L.; Parnin, C.: Synthesizing continuous de ployment practices used in software development. In: Proc. of Agile Conference; pg. 1-10; DOI: 10.1109/Agile.2015.12; Washington DC, USA. 2015
+1. Rahman, A. A. U.; Helms, E.; Williams, L.; Parnin, C.: Synthesizing continuous deployment practices used in software development. In: Proc. of Agile Conference; pg. 1-10; DOI: 10.1109/Agile.2015.12; Washington DC, USA. 2015
+1. Daniel Ståhl, Jan Bosch: Cinders: The continuous integration and delivery architecture framework. In: Information and Software Technology, Vol. 83, pg 76–93; DOI: [10.1016/j.infsof.2016.11.006](http://dx.doi.org/10.1016/j.infsof.2016.11.006); 2017
 
 ### Background reading
 
@@ -36,3 +37,4 @@ These papers provide some theoretical background. They may not be discussed dire
 The following papers might be helpful to elaborate on specific topics, either to support the project part of the course, or to trigger further studies after the course. 
 
 1. Knauss, E.; Pelliccione, P.; Heldal, R.; Ågren, M.; Hellman, S. & Maniette, D.: Continuous Integration Beyond the Team: A Tooling Perspective on Challenges in the Automotive Industry. In: Proceedings of the 10th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM ’16), ACM, DOI: 10.1145/2961111.2962639, 2016
+1. Daniel Ståhl, Torvald Mårtenssonb, Jan Bosch: The Continuity of Continuous Integration: Correlations and Consequences. In: Journal of Systems and Software; DOI: [10.1016/j.jss.2017.02.003](http://dx.doi.org/10.1016/j.jss.2017.02.003), 2017
