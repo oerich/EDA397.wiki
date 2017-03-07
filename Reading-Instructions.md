@@ -12,15 +12,27 @@ Note that Ch. 6 introduces a family of methodologies. The details of these are n
 
 ## Papers
 
-*Note:* We are currently updating the reading list. Please expect some changes. Papers that we add will be discussed in lectures.
+The list of papers below is part of the reading list. By default, all of these papers can be relevant for the exam. We will however focus on some aspects during lectures and will also indicate which papers should be prepared in detail for the exam. We see four different categories of papers
 
-The first two papers introduces Agile methods and Scrum. The next three (3-5) focus on how Agile methods could/should be deployed. The final paper presents an experience study of how Agile teams work. You should read and reflect on these six papers; the material will be included in the exam.
+### Complementing papers
+
+These papers offer more detail beyond the course book and are referenced in lectures. The first two papers introduces Agile methods and Scrum.
 
 1. [An Introduction to Agile Methods](https://github.com/oerich/EDA397/blob/master/Papers/cohen_2004_intro_to_agile_methods.pdf?raw=true) 
-2. [Scrum Development Process](https://github.com/oerich/EDA397/blob/master/Papers/schwaber_1995_scrum_dev_process.pdf?raw=true)
-3. [The relationship between organizational culture and the deployment of agile methods](https://github.com/oerich/EDA397/blob/master/Papers/iivari_2011_ist.pdf?raw=true)
-4. [Toward Agile: An integrated analysis of quantitative and qualitative field data on software development agility](https://github.com/oerich/EDA397/blob/master/Papers/lee_2010_integrated_analysis_of_sw_dev_agility.pdf?raw=true)
-5. [A Disciplined Approach to Adopting Agile Practices: The Agile Adoption Framework](https://github.com/oerich/EDA397/blob/master/Papers/sidky_agile_adoption_framework.pdf?raw=true)
-6. [Experience report: the social nature of agile teams](https://github.com/oerich/EDA397/blob/master/Papers/whitworth_2008_social_nature_agile_teams.pdf?raw=true)
+1. [Scrum Development Process](https://github.com/oerich/EDA397/blob/master/Papers/schwaber_1995_scrum_dev_process.pdf?raw=true)
+1. Nilsson, A.; Berger, C.; Bosch, J.: Visualizing Testing Activities to Support Continuous Integration: A Multiple Case Study. In: Proc. of 15th Int. Conf. on Agile Processes in Software Engineering and Extreme Programming (XP 2014), pp 171-186, DOI 10.1007/978-3-319-06862-6_12, Rome, Italy, 2014.
+1. Rahman, A. A. U.; Helms, E.; Williams, L.; Parnin, C.: Synthesizing continuous de ployment practices used in software development. In: Proc. of Agile Conference; pg. 1-10; DOI: 10.1109/Agile.2015.12; Washington DC, USA. 2015
 
-(There are more papers in the papers-folder in the repo, but those are not part of the course material. I left the file in case anyone wanted to read it (out of interest)).
+### Background reading
+
+These papers provide some theoretical background. They may not be discussed directly in the lectures, but can contribute to the exam.  Paper 1-3 focus on how Agile methods could/should be deployed. The final paper presents an experience study of how Agile teams work. 
+
+1. [The relationship between organizational culture and the deployment of agile methods](https://github.com/oerich/EDA397/blob/master/Papers/iivari_2011_ist.pdf?raw=true)
+1. [Toward Agile: An integrated analysis of quantitative and qualitative field data on software development agility](https://github.com/oerich/EDA397/blob/master/Papers/lee_2010_integrated_analysis_of_sw_dev_agility.pdf?raw=true)
+1. [A Disciplined Approach to Adopting Agile Practices: The Agile Adoption Framework](https://github.com/oerich/EDA397/blob/master/Papers/sidky_agile_adoption_framework.pdf?raw=true)
+1. [Experience report: the social nature of agile teams](https://github.com/oerich/EDA397/blob/master/Papers/whitworth_2008_social_nature_agile_teams.pdf?raw=true)
+
+### Further reading
+The following papers might be helpful to elaborate on specific topics, either to support the project part of the course, or to trigger further studies after the course. 
+
+1. Knauss, E.; Pelliccione, P.; Heldal, R.; Ågren, M.; Hellman, S. & Maniette, D.: Continuous Integration Beyond the Team: A Tooling Perspective on Challenges in the Automotive Industry. In: Proceedings of the 10th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM ’16), ACM, DOI: 10.1145/2961111.2962639, 2016
