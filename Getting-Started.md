@@ -13,7 +13,7 @@ Content-wise, the demo project provides two things:
 2. [A report template](https://github.com/magagr/adp_project/blob/master/report_template.md),
   covering both the sprints and the final postmortem reflection.
 
-These are both in written in markdown; other formats -- tex, docx, and pdf --
+These are both in written in markdown; other formats: tex, docx, and pdf,
 are created by the build,
 and deployed to the [releases area](https://github.com/magagr/adp_project/releases).
 
@@ -29,8 +29,8 @@ The [about](https://git-scm.com/about) section of the git web site covers some n
 
 
 # Github
-Github provides quite extensive [documentation](https://help.github.com/).
-For example the basics of [creating a repo](https://help.github.com/articles/create-a-repo/).
+Github provides quite extensive [documentation](https://help.github.com/),
+for example the basics of [creating a repo](https://help.github.com/articles/create-a-repo/).
 
 ## Visualization
 A [project board](https://github.com/magagr/adp_project/projects/1) visualizes the work of the team,
@@ -42,7 +42,7 @@ To populate to project board, issues need first be [created](https://help.github
 
 Further documentation from github:
 - [Issue tracking](https://help.github.com/articles/managing-your-work-with-issues/)
-- [Project boards]https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
+- [Project boards](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
 
 
 # Continuous integration with Travis CI
