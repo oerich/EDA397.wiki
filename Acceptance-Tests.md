@@ -2,14 +2,14 @@
 
 Each team will have a time boxed session with the product owner (Terese) and agile coach (Magnus).
 
-If any team member is participating remotely,
-in order to keep within the time box,
+In order to keep within the time box,
+if any team member is participating remotely,
 please have the communication setup before your slot starts.
 
-1. Demo: the team demos the features commited to for the completed sprint.
+1. Demo: the team demos the features committed to for the completed sprint.
 Again, time is short, so please have your software up and running.
 
-2. Planning: the team and the product owner agrees on the commitment for the comming sprint.
+2. Planning: the team and the product owner agrees on the commitment for the coming sprint.
 
 3. Retrospective; the team and the coach discuss:
     - What worked well during the sprint?
