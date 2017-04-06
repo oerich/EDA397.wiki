@@ -4,3 +4,42 @@ To join a team, please enter fill out this [survey](https://www.surveymonkey.com
 
 ***
 
+# Team 1
+
+<https://github.com/Kemekaze/EDA397G1>
+
+# Team 2
+
+<https://github.com/tholene/eda397-group2>
+
+# Team 3
+
+<https://github.com/lol2kpe/EDA397_Team3>
+
+# Team 4
+
+<https://github.com/Ionman64/ASDPGroup4>
+
+# Team 5
+
+<https://github.com/ITVolt/EDA397/tree/dev>
+
+# Team 6
+
+# Team 7
+
+# Team 8
+
+- <https://github.com/Team8-EDA397/LetsLunch>
+
+- <https://travis-ci.org/Team8-EDA397/LetsLunch>
+
+# Team 9
+
+- <https://.github.com/mlonn/EDA397-Team-9>
+
+- <https://travis-ci.org/mlonn/EDA397-Team-9>
+
+# Team 10
+
+
