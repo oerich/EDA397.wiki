@@ -26,7 +26,11 @@ To join a team, please enter fill out this [survey](https://www.surveymonkey.com
 
 # Team 6
 
+<https://github.com/bertogs/Team6-EDA397-2017>
+
 # Team 7
+
+<https://github.com/patrikmolsson/group-seven>
 
 # Team 8
 
@@ -42,4 +46,8 @@ To join a team, please enter fill out this [survey](https://www.surveymonkey.com
 
 # Team 10
 
+- <https://github.com/DerWischer/Agile10>
 
+- <https://trello.com/b/rfiw35iq/roommates>
+
+- <https://agile10.slack.com/>
