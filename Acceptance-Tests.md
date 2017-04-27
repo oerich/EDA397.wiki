@@ -19,16 +19,16 @@ Again, time is short, so please have your software up and running.
 ## Schedule for the acceptance tests for the current sprint.
 | Date | Time (20 min/each) | Team | Room
 | --- | --- | --- | ---
-| Thursday Apr-27 | 13.15 – 13.35 | Team 1 | J317
+| Thursday Apr-27 | 13.15 – 13.35 | Team 1 | J321
 | | 13.35 – 13.55 | Team 2 | J322
-| | 13.55 – 14.15 | Team 3 | J317
+| | 13.55 – 14.15 | Team 3 | J321
 | | break | |
 | | 14.20 – 14.40 | Team 4 | J322
-| | 14.40 – 15.00 | Team 5 | J317
+| | 14.40 – 15.00 | Team 5 | J321
 | | break | |
 | | 15.15 – 15.35 | Team 6 | J322
-| | 15.35 – 15.55 | Team 7 | J317
+| | 15.35 – 15.55 | Team 7 | J321
 | | 15.55 – 16.15 | Team 8 | J322
 | | break | |
-| | 16.20 – 16.40 | Team 9 | J317
+| | 16.20 – 16.40 | Team 9 | J321
 | | 16.40 – 17.00 | Team 10 | J322
