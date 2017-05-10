@@ -13,8 +13,8 @@ Again, time is short, so please have your software up and running.
 
 3. Retrospective; the team and the coach discuss:
     - What worked well during the sprint?
-    - What can be improved for the next sprint?
-    - What practices are left to try?
+    - What could still be improved?
+    - Reflections for the postmortem report.
 
 ## Schedule for the acceptance tests for the current sprint.
 | Date | Time (20 min/each) | Team | Room
