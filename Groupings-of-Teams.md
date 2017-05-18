@@ -40,7 +40,7 @@ To join a team, please enter fill out this [survey](https://www.surveymonkey.com
 
 # Team 9
 
-- <https://.github.com/mlonn/EDA397-Team-9>
+- <https://github.com/mlonn/EDA397-Team-9>
 
 - <https://travis-ci.org/mlonn/EDA397-Team-9>
 
